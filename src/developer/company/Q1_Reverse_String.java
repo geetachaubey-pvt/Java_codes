@@ -7,3 +7,14 @@ public class Q1_Reverse_String {
         System.out.println("Reverse string:" + reversed) ;
     }
 }
+//git init
+//
+//git remote add origin https://github.com/geetachaubey-pvt/java_code.git
+//
+//git branch -M main
+//
+//git add .
+//
+//git commit -m "First commit"
+//
+//git push -u origin main
